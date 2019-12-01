@@ -1,1 +1,2 @@
 AOP stands for Aspect Oriented Programming and it is a software programming paradigm which aims at increasing modularity by separating cross-cutting concerns like logging, security, caching, transaction management in modules. A cross-cutting concern though is not part of the main business logic of the application may spread across the entire application.
+In AOP words an Aspect is a cross-cutting concern.
